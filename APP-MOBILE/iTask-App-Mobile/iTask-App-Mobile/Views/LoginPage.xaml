@@ -16,10 +16,10 @@
             <Label Text="Gestão de Tarefas Kanban" FontFamily="InterRegular" HorizontalTextAlignment="Center"/>
             <StackLayout Margin="0,20,0,0" Spacing="10">
                 <Frame Padding="10,3" CornerRadius="15" >
-                    <Entry Placeholder="Username" Text="{Binding Username}" FontFamily="InterRegular" x:Name="UsernameEntry" PlaceholderColor="{StaticResource Gray400}"/>
+                    <Entry Placeholder="Username" ClearButtonVisibility="WhileEditing" Text="{Binding Username}" FontFamily="InterRegular" x:Name="UsernameEntry" PlaceholderColor="{StaticResource Gray400}"/>
                 </Frame>
                 <Frame Padding="10,3" CornerRadius="15">
-                    <Entry Placeholder="Password" Text="{Binding Password}" IsPassword="True" FontFamily="InterRegular" x:Name="SenhaEntry" PlaceholderColor="{StaticResource Gray400}"/>
+                    <Entry Placeholder="Password" ClearButtonVisibility="WhileEditing" Text="{Binding Password}" IsPassword="True" FontFamily="InterRegular" x:Name="SenhaEntry" PlaceholderColor="{StaticResource Gray400}"/>
                 </Frame>
             </StackLayout>
 

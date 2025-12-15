@@ -22,12 +22,12 @@ namespace iTaskAPI.Repository.TarefaRepository
             if (novoEstado == "Doing" && tarefa.EstadoAtual == "To Do")
             {
                 // Começou agora
-                tarefa.DataRealInicio = DateTime.UtcNow;
+                tarefa.DataRealInicio = DateTime.Now;
             }
             else if (novoEstado == "Done" && tarefa.EstadoAtual == "Doing")
             {
                 // Terminou agora
-                tarefa.DataRealFim = DateTime.UtcNow;
+                tarefa.DataRealFim = DateTime.Now;
 
                 // Proteção: Se por acaso DataRealInicio for null (erro antigo), define agora para não quebrar o cálculo
                 if (tarefa.DataRealInicio == null)

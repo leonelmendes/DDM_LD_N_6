@@ -222,34 +222,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.dll": {
@@ -366,12 +366,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -449,7 +449,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -2571,34 +2571,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.dll": {
@@ -2715,12 +2715,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -2798,7 +2798,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -4920,34 +4920,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.dll": {
@@ -5064,12 +5064,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -5147,7 +5147,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -7269,34 +7269,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.dll": {
@@ -7413,12 +7413,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -7496,7 +7496,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -9618,34 +9618,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.dll": {
@@ -9762,12 +9762,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -9845,7 +9845,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -11967,34 +11967,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/netstandard2.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.dll": {
@@ -12111,12 +12111,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-android35.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -12194,7 +12194,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -14300,34 +14300,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.dll": {
@@ -14444,12 +14444,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -14516,7 +14516,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -14934,34 +14934,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.dll": {
@@ -15078,12 +15078,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -15150,7 +15150,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -15713,34 +15713,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.dll": {
@@ -15857,12 +15857,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -15929,7 +15929,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -16492,34 +16492,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.dll": {
@@ -16636,12 +16636,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -16708,7 +16708,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -17271,34 +17271,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.dll": {
@@ -17415,12 +17415,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -17487,7 +17487,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -18050,34 +18050,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-ios10.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.dll": {
@@ -18194,12 +18194,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-ios18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -18266,7 +18266,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -18810,34 +18810,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.dll": {
@@ -18954,12 +18954,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -19026,7 +19026,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -19444,34 +19444,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.dll": {
@@ -19588,12 +19588,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -19660,7 +19660,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -20223,34 +20223,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.dll": {
@@ -20367,12 +20367,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -20439,7 +20439,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -21002,34 +21002,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.dll": {
@@ -21146,12 +21146,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -21218,7 +21218,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -21781,34 +21781,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.dll": {
@@ -21925,12 +21925,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -21997,7 +21997,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -22560,34 +22560,34 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-maccatalyst13.1/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.dll": {
@@ -22704,12 +22704,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-maccatalyst18.0/Microsoft.Maui.Controls.Xaml.dll": {
@@ -22776,7 +22776,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -23364,34 +23364,34 @@
           }
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.dll": {
@@ -23508,12 +23508,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.Xaml.dll": {
@@ -23608,7 +23608,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -24258,34 +24258,34 @@
           }
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.dll": {
@@ -24402,12 +24402,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.Xaml.dll": {
@@ -24502,7 +24502,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -25243,34 +25243,34 @@
           }
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.dll": {
@@ -25387,12 +25387,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.Xaml.dll": {
@@ -25487,7 +25487,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -26228,34 +26228,34 @@
           }
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.dll": {
@@ -26372,12 +26372,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.Xaml.dll": {
@@ -26472,7 +26472,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -27213,34 +27213,34 @@
           }
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.dll": {
@@ -27357,12 +27357,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.Xaml.dll": {
@@ -27457,7 +27457,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -28201,34 +28201,34 @@
           }
         }
       },
-      "Microsoft.Maui.Controls/9.0.111": {
+      "Microsoft.Maui.Controls/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Build.Tasks": "9.0.111",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111",
-          "Microsoft.Maui.Resizetizer": "9.0.111"
+          "Microsoft.Maui.Controls.Build.Tasks": "9.0.120",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120",
+          "Microsoft.Maui.Resizetizer": "9.0.120"
         }
       },
-      "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
+      "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Controls.Xaml": "9.0.111"
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Controls.Xaml": "9.0.120"
         },
         "build": {
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.props": {},
           "buildTransitive/net6.0-windows10.0.17763.0/Microsoft.Maui.Controls.Build.Tasks.targets": {}
         }
       },
-      "Microsoft.Maui.Controls.Core/9.0.111": {
+      "Microsoft.Maui.Controls.Core/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Extensions.DependencyInjection": "9.0.8",
-          "Microsoft.Extensions.Logging": "9.0.8",
-          "Microsoft.Extensions.Logging.Abstractions": "9.0.8",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Extensions.DependencyInjection": "9.0.9",
+          "Microsoft.Extensions.Logging": "9.0.9",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.9",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.dll": {
@@ -28345,12 +28345,12 @@
           }
         }
       },
-      "Microsoft.Maui.Controls.Xaml/9.0.111": {
+      "Microsoft.Maui.Controls.Xaml/9.0.120": {
         "type": "package",
         "dependencies": {
-          "Microsoft.Extensions.Configuration": "9.0.8",
-          "Microsoft.Maui.Controls.Core": "9.0.111",
-          "Microsoft.Maui.Core": "9.0.111"
+          "Microsoft.Extensions.Configuration": "9.0.9",
+          "Microsoft.Maui.Controls.Core": "9.0.120",
+          "Microsoft.Maui.Core": "9.0.120"
         },
         "compile": {
           "lib/net9.0-windows10.0.19041/Microsoft.Maui.Controls.Xaml.dll": {
@@ -28445,7 +28445,7 @@
           }
         }
       },
-      "Microsoft.Maui.Resizetizer/9.0.111": {
+      "Microsoft.Maui.Resizetizer/9.0.120": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.Maui.Resizetizer.props": {},
@@ -29394,10 +29394,10 @@
         "microsoft.io.recyclablememorystream.nuspec"
       ]
     },
-    "Microsoft.Maui.Controls/9.0.111": {
-      "sha512": "QrLBmvzWvuMqxUDShBrWvI8JNPm19NwkA6PEf40NV7SRttrGxAaWSZUijeICeyZX+ZdshGdOBxsenqu982n/XQ==",
+    "Microsoft.Maui.Controls/9.0.120": {
+      "sha512": "O4hPe1zGjB82/aV4EeW8cmIM3vFcTGEXGEO/z1Pl320bJEdG9Ms7RSECeI9kKjcG4lp1TC9w+7dNYgogQEPCkA==",
       "type": "package",
-      "path": "microsoft.maui.controls/9.0.111",
+      "path": "microsoft.maui.controls/9.0.120",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -29405,14 +29405,14 @@
         "LICENSE.TXT",
         "README.md",
         "THIRD-PARTY-NOTICES.TXT",
-        "microsoft.maui.controls.9.0.111.nupkg.sha512",
+        "microsoft.maui.controls.9.0.120.nupkg.sha512",
         "microsoft.maui.controls.nuspec"
       ]
     },
-    "Microsoft.Maui.Controls.Build.Tasks/9.0.111": {
-      "sha512": "4s5drnlstylNE4fCtwvMZsV1RE4TmNygIkd2dsIN3kCsItrV1kKOnDU6voB+sYKeAWQplJL5eTqCcROD3xihLg==",
+    "Microsoft.Maui.Controls.Build.Tasks/9.0.120": {
+      "sha512": "ArHyEFG00KrQITbDnvEz3W6b2+qQuNXEDvTbEOwq0u7D94W7LaaltzX01KvmyTaboaMAOPeJmLNF4aCWc+krgw==",
       "type": "package",
-      "path": "microsoft.maui.controls.build.tasks/9.0.111",
+      "path": "microsoft.maui.controls.build.tasks/9.0.120",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -29494,14 +29494,14 @@
         "buildTransitive/netstandard2.0/zh-HK/Microsoft.Maui.Controls.Build.Tasks.resources.dll",
         "buildTransitive/netstandard2.0/zh-Hans/Microsoft.Maui.Controls.Build.Tasks.resources.dll",
         "buildTransitive/netstandard2.0/zh-Hant/Microsoft.Maui.Controls.Build.Tasks.resources.dll",
-        "microsoft.maui.controls.build.tasks.9.0.111.nupkg.sha512",
+        "microsoft.maui.controls.build.tasks.9.0.120.nupkg.sha512",
         "microsoft.maui.controls.build.tasks.nuspec"
       ]
     },
-    "Microsoft.Maui.Controls.Core/9.0.111": {
-      "sha512": "Ds1/w2VAhZvqA/xBbmFRK+KbfE8p2KpqgujifVGCZBndz5oOgE18pF01/Q/MV+AQo9ze9dvmUMgQyQDGBTU3hg==",
+    "Microsoft.Maui.Controls.Core/9.0.120": {
+      "sha512": "TSXVtNZvywsKgTYxuCOZooqzVBKdUPAp1wkzMfvKx/pMGLKhYWWQiIaC8sIob4eHMmMsei+tMUA+rfn3fyDZUQ==",
       "type": "package",
-      "path": "microsoft.maui.controls.core/9.0.111",
+      "path": "microsoft.maui.controls.core/9.0.120",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -29863,14 +29863,14 @@
         "lib/netstandard2.1/zh-HK/Microsoft.Maui.Controls.resources.dll",
         "lib/netstandard2.1/zh-Hans/Microsoft.Maui.Controls.resources.dll",
         "lib/netstandard2.1/zh-Hant/Microsoft.Maui.Controls.resources.dll",
-        "microsoft.maui.controls.core.9.0.111.nupkg.sha512",
+        "microsoft.maui.controls.core.9.0.120.nupkg.sha512",
         "microsoft.maui.controls.core.nuspec"
       ]
     },
-    "Microsoft.Maui.Controls.Xaml/9.0.111": {
-      "sha512": "55sFyXvNaqpcWxwhHGQmYfWriXlqGlbGzlGcLwjM2c7NFGya+oANTYKL+071F/oAbrZFRliP2WxAASFh+XArxg==",
+    "Microsoft.Maui.Controls.Xaml/9.0.120": {
+      "sha512": "bjtPO+bUiH09OsqwlpvGiEFoZiIkZ3+obhAh3mg23+wGJtLO7IN4OajSaO/Ao7iuVvQQHed0SNW27F35iOnURA==",
       "type": "package",
-      "path": "microsoft.maui.controls.xaml/9.0.111",
+      "path": "microsoft.maui.controls.xaml/9.0.120",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -29923,7 +29923,7 @@
         "lib/netstandard2.1/Microsoft.Maui.Controls.Xaml.dll",
         "lib/netstandard2.1/Microsoft.Maui.Controls.Xaml.pdb",
         "lib/netstandard2.1/Microsoft.Maui.Controls.Xaml.xml",
-        "microsoft.maui.controls.xaml.9.0.111.nupkg.sha512",
+        "microsoft.maui.controls.xaml.9.0.120.nupkg.sha512",
         "microsoft.maui.controls.xaml.nuspec"
       ]
     },
@@ -30088,10 +30088,10 @@
         "microsoft.maui.graphics.win2d.winui.desktop.nuspec"
       ]
     },
-    "Microsoft.Maui.Resizetizer/9.0.111": {
-      "sha512": "wM9Y4fIk0MJ0bjvZ0weOOBwRzaMx7Zeub7G2T1m3yJ0YyYYb9vpIn3Wgtb4eFCIZAq6s91tigOj/WRdsrfcSxw==",
+    "Microsoft.Maui.Resizetizer/9.0.120": {
+      "sha512": "/Jz6niEsmnHHTEKEiBz18ohTEFYNbA9ce3IVH1THefIDEaQ+wbQq6Dq7mUzDNg9OI/qtUJ5+1vGcFad2X9q2Wg==",
       "type": "package",
-      "path": "microsoft.maui.resizetizer/9.0.111",
+      "path": "microsoft.maui.resizetizer/9.0.120",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -30140,7 +30140,7 @@
         "buildTransitive/x64/libSkiaSharp.so",
         "buildTransitive/x86/libHarfBuzzSharp.dll",
         "buildTransitive/x86/libSkiaSharp.dll",
-        "microsoft.maui.resizetizer.9.0.111.nupkg.sha512",
+        "microsoft.maui.resizetizer.9.0.120.nupkg.sha512",
         "microsoft.maui.resizetizer.nuspec"
       ]
     },
@@ -34198,7 +34198,7 @@
       "CommunityToolkit.Maui.Core >= 12.3.0",
       "CommunityToolkit.Mvvm >= 8.4.0",
       "Microsoft.Extensions.Logging.Debug >= 9.0.11",
-      "Microsoft.Maui.Controls >= 9.0.111",
+      "Microsoft.Maui.Controls >= 9.0.120",
       "Microsoft.NET.ILLink.Tasks >= 9.0.11",
       "Newtonsoft.Json >= 13.0.4",
       "System.ObjectModel >= 4.3.0"
@@ -34207,7 +34207,7 @@
       "CommunityToolkit.Maui.Core >= 12.3.0",
       "CommunityToolkit.Mvvm >= 8.4.0",
       "Microsoft.Extensions.Logging.Debug >= 9.0.11",
-      "Microsoft.Maui.Controls >= 9.0.111",
+      "Microsoft.Maui.Controls >= 9.0.120",
       "Microsoft.NET.ILLink.Tasks >= 9.0.11",
       "Newtonsoft.Json >= 13.0.4",
       "System.ObjectModel >= 4.3.0"
@@ -34216,7 +34216,7 @@
       "CommunityToolkit.Maui.Core >= 12.3.0",
       "CommunityToolkit.Mvvm >= 8.4.0",
       "Microsoft.Extensions.Logging.Debug >= 9.0.11",
-      "Microsoft.Maui.Controls >= 9.0.111",
+      "Microsoft.Maui.Controls >= 9.0.120",
       "Microsoft.NET.ILLink.Tasks >= 9.0.11",
       "Newtonsoft.Json >= 13.0.4",
       "System.ObjectModel >= 4.3.0"
@@ -34225,7 +34225,7 @@
       "CommunityToolkit.Maui.Core >= 12.3.0",
       "CommunityToolkit.Mvvm >= 8.4.0",
       "Microsoft.Extensions.Logging.Debug >= 9.0.11",
-      "Microsoft.Maui.Controls >= 9.0.111",
+      "Microsoft.Maui.Controls >= 9.0.120",
       "Newtonsoft.Json >= 13.0.4",
       "System.ObjectModel >= 4.3.0"
     ]
@@ -34311,7 +34311,7 @@
           },
           "Microsoft.Maui.Controls": {
             "target": "Package",
-            "version": "[9.0.111, )"
+            "version": "[9.0.120, )"
           },
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
@@ -34361,7 +34361,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
       },
       "net9.0-ios26.0": {
         "targetAlias": "net9.0-ios",
@@ -34380,7 +34380,7 @@
           },
           "Microsoft.Maui.Controls": {
             "target": "Package",
-            "version": "[9.0.111, )"
+            "version": "[9.0.120, )"
           },
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
@@ -34411,11 +34411,11 @@
         "downloadDependencies": [
           {
             "name": "Microsoft.iOS.Ref.net9.0_26.0",
-            "version": "[26.0.9769, 26.0.9769]"
+            "version": "[26.0.9777, 26.0.9777]"
           },
           {
             "name": "Microsoft.iOS.Runtime.iossimulator-x64.net9.0_26.0",
-            "version": "[26.0.9769, 26.0.9769]"
+            "version": "[26.0.9777, 26.0.9777]"
           }
         ],
         "frameworkReferences": {
@@ -34426,7 +34426,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
       },
       "net9.0-maccatalyst26.0": {
         "targetAlias": "net9.0-maccatalyst",
@@ -34445,7 +34445,7 @@
           },
           "Microsoft.Maui.Controls": {
             "target": "Package",
-            "version": "[9.0.111, )"
+            "version": "[9.0.120, )"
           },
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
@@ -34477,11 +34477,11 @@
         "downloadDependencies": [
           {
             "name": "Microsoft.MacCatalyst.Ref.net9.0_26.0",
-            "version": "[26.0.9769, 26.0.9769]"
+            "version": "[26.0.9777, 26.0.9777]"
           },
           {
             "name": "Microsoft.MacCatalyst.Runtime.maccatalyst-x64.net9.0_26.0",
-            "version": "[26.0.9769, 26.0.9769]"
+            "version": "[26.0.9777, 26.0.9777]"
           }
         ],
         "frameworkReferences": {
@@ -34492,7 +34492,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
       },
       "net9.0-windows10.0.19041": {
         "targetAlias": "net9.0-windows10.0.19041.0",
@@ -34511,7 +34511,7 @@
           },
           "Microsoft.Maui.Controls": {
             "target": "Package",
-            "version": "[9.0.111, )"
+            "version": "[9.0.120, )"
           },
           "Newtonsoft.Json": {
             "target": "Package",
@@ -34547,7 +34547,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101\\RuntimeIdentifierGraph.json"
       }
     },
     "runtimes": {

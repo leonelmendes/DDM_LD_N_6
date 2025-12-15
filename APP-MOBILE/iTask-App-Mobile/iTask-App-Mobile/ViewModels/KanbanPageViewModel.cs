@@ -150,12 +150,13 @@ namespace iTask_App_Mobile.ViewModels
                 {
                     await App.Current.MainPage.DisplayAlert("Sucesso", "Movido com Sucesso!", "Ok");
 
-                    if (tarefa.EstadoAtual == "Doing")
+                    // Já implemnetei na API 
+                    /*if (tarefa.EstadoAtual == "Doing")
                         tarefa.DataRealInicio = DateTime.Now;
                     if (tarefa.EstadoAtual == "Done")
                         tarefa.DataRealFim = DateTime.Now;
 
-                    var request = await _tarefaService.AtualizarTarefaAsync(tarefa.Id, tarefa);
+                    var request = await _tarefaService.AtualizarTarefaAsync(tarefa.Id, tarefa);*/
 
                 }
                 else
